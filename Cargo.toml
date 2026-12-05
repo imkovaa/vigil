@@ -1,0 +1,12 @@
+[package]
+name = "vigil"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Self-contained observability: Gorilla-compressed time series, a PromQL subset, log search, alerts and a web UI"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+lto = true
